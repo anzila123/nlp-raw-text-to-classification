@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+figs/
+*.pyc
+.DS_Store
